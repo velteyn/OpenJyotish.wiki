@@ -1,0 +1,77 @@
+# GUI Guide
+
+Launch: `jhora gui` or `./run.sh`.
+
+## Layout
+
+```
+┌─ Input Form ──────────────────────────────────────┐
+│ Date: [____]  Time: [____]                        │
+│ City: [____________][Find]                        │
+│ TZ:   [____][🕐 Now]  Lat: [____] Lon: [____][Locate]│
+│ [Style▼][Ayanamsa▼][Navamsa]         [Calculate]  │
+└───────────────────────────────────────────────────┘
+
+┌─ 8 Main Tabs ─────────────────────────────────────┐
+│ Dashboard │ Chart & Varga │ Strengths │ Dasas     │
+│ Transits & Tajaka │ Special │ AI & Learn │ Tools  │
+└───────────────────────────────────────────────────┘
+```
+
+## Getting Started
+
+1. Fill the form: Date, Time, Latitude, Longitude, Timezone
+2. Click **Find** to search a city (auto-fills lat/lon/tz)
+3. Click **Now** for current date/time
+4. Click **Calculate** or press Enter
+
+## Tab Categories
+
+### Dashboard
+Single-page overview: current dasa, transits, strengths, upcoming events.
+Your daily starting point.
+
+### Chart & Varga
+Sub-tabs: Chart View, Planets, Houses & Chalit, Varga Charts, Yogas.
+Full chart analysis with South/North/East Indian styles.
+
+### Strengths
+Sub-tabs: Shadbala (all 6 components), Arudha & Karaka, Ashtakavarga.
+Three stacked tables showing planetary and house strengths.
+
+### Dasas
+Vimsottari dasa with interactive bar chart. Click bars to expand antardasas.
+White vertical line marks "NOW". Colored by planet.
+
+### Transits & Tajaka
+Sub-tabs: Transits, Tajaka & TP, Mundane.
+Current transits with SAV scores, solar return charts, world events.
+
+### Special
+Sub-tabs: Matchmaking, Prasna, Muhurta.
+Two-chart compatibility, horary by number, electional timing.
+
+### AI & Learn
+Sub-tabs: AI Chat, AI Teacher, Knowledge, Reading.
+LLM interpretation, interactive teaching, textbook search, rule-based reading.
+
+### Tools
+Ephemeris: daily planet table for any date range.
+
+## Keyboard Shortcuts
+
+| Key | Action |
+|-----|--------|
+| `Ctrl+O` | Import .jhd file |
+| `Ctrl+S` | Save to database |
+| `Ctrl+Shift+S` | Export .jhd |
+| `Ctrl+B` | Browse saved charts |
+| `Ctrl+Q` | Exit |
+
+## File Menu
+
+- **Import .jhd** — Load original JHora format
+- **Save to Database** — SQLite storage
+- **Export .jhd** — Save in JHora format
+- **Browse Charts** — List/load/delete saved charts
+- **Export Report (HTML)** — Styled, printable report
