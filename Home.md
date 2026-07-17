@@ -1,6 +1,6 @@
 # OpenJyotish Wiki
 
-Free, open-source, cross-platform Vedic astrology toolkit (AGPL v3.0).
+Free, open-source, cross-platform Vedic astrology toolkit (GPL v3.0).
 
 ## Navigation
 
