@@ -5,12 +5,12 @@ Launch: `jhora gui` or `./run.sh`.
 ## Layout
 
 ```
-┌─ Input Form ──────────────────────────────────────┐
-│ Date: [____]  Time: [____]                        │
-│ City: [____________][Find]                        │
-│ TZ:   [____][🕐 Now]  Lat: [____] Lon: [____][Locate]│
-│ [Style▼][Ayanamsa▼][Navamsa]         [Calculate]  │
-└───────────────────────────────────────────────────┘
+┌─ Input Form ──────────────────────────────────────────┐
+│ Date: [____]  Time: [____]                            │
+│ City: [____________][Find]                            │
+│ TZ:   [____][🕐 Now]  Lat: [____] Lon: [____][Locate] │
+│ [Style▼][Ayanamsa▼][Navamsa]         [Calculate]      │
+└───────────────────────────────────────────────────────┘
 
 ┌─ 8 Main Tabs ─────────────────────────────────────┐
 │ Dashboard │ Chart & Varga │ Strengths │ Dasas     │
