@@ -8,4 +8,5 @@
 - [AI & Predictions](AI-and-Predictions)
 - [Birth Data Format](Birth-Data-Format)
 - [Architecture](Architecture)
+- [AI Complete Guide](AI-Complete-Guide)
 - [FAQ](FAQ)
