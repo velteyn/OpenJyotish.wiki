@@ -208,7 +208,7 @@ Fill the form with date, time, latitude, longitude, timezone.
 Use the **Find** button to search a city (auto-fills coordinates).
 Click **Calculate** to compute your chart.
 
-![AI Main Tab — Birth Data Form](screenshots/ai_01_birth_data.png)
+![AI Main Tab — Birth Data Form](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_01_birth_data.png)
 
 ### Step 2: Configure AI Provider
 
@@ -217,7 +217,7 @@ Open **AI and Learn → Settings** tab:
 2. Model name auto-detected on first check
 3. Click **Check Provider** — green status means connected
 
-![AI Settings Tab — Provider Config](screenshots/ai_02_settings_provider.png)
+![AI Settings Tab — Provider Config](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_02_settings_provider.png)
 
 ### Step 3: Build Vector Database (Recommended)
 
@@ -226,7 +226,7 @@ In the same **Settings** tab:
 2. Wait 5-10 minutes — shows live progress per textbook
 3. Green "READY" when complete
 
-![AI Settings Tab — Vector DB Build](screenshots/ai_03_vdb_build.png)
+![AI Settings Tab — Vector DB Build](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_03_vdb_build.png)
 
 ### Step 4: Generate a Reading
 
@@ -236,7 +236,7 @@ Open **AI and Learn → AI Chat** tab:
 3. Click **Interpret Chart**
 4. The reading streams live with bold formatting
 
-![AI Chat Tab — Chart Interpretation](screenshots/ai_04_chat_interpret.png)
+![AI Chat Tab — Chart Interpretation](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_04_chat_interpret.png)
 
 ### Step 5: Ask Specific Questions
 
@@ -245,14 +245,14 @@ In the same **AI Chat** tab:
 2. Click **Ask**
 3. The AI answers with references to your chart data
 
-![AI Chat Tab — Q&A](screenshots/ai_05_chat_ask.png)
+![AI Chat Tab — Q&A](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_05_chat_ask.png)
 
 ### Step 6: Get Remedial Suggestions
 
 Click **Suggest Remedies** for gemstone, mantra, and ritual recommendations
 based on your chart's weakest areas.
 
-![AI Chat Tab — Remedies](screenshots/ai_06_chat_remedies.png)
+![AI Chat Tab — Remedies](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_06_chat_remedies.png)
 
 ### Step 7: Learn with the AI Teacher
 
@@ -261,7 +261,7 @@ Open **AI and Learn → AI Teacher** tab:
 2. Click **Ask Guru**
 3. The Teacher searches 16 textbooks and explains step by step
 
-![AI Teacher Tab](screenshots/ai_07_teacher.png)
+![AI Teacher Tab](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_07_teacher.png)
 
 ---
 
