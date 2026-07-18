@@ -196,3 +196,85 @@ See [CLI Reference](CLI-Reference) for all 27 commands.
 | "Embedding failed" | Load nomic-embed-text model in your AI server |
 | Build hangs | Use batch_size=5, throttle=1s. Check LM Studio logs |
 | PC freezes during build | The build runs in background. Wait for progress updates. |
+
+## GUI Workflow — AI Predictions Step by Step
+
+The GUI provides the same AI features with a visual interface. All computation
+happens locally — your chart data never leaves your machine.
+
+### Step 1: Enter Birth Data
+
+Fill the form with date, time, latitude, longitude, timezone.
+Use the **Find** button to search a city (auto-fills coordinates).
+Click **Calculate** to compute your chart.
+
+![AI Main Tab — Birth Data Form](screenshots/ai_01_birth_data.png)
+
+### Step 2: Configure AI Provider
+
+Open **AI and Learn → Settings** tab:
+1. Select provider (LM Studio / Ollama)
+2. Model name auto-detected on first check
+3. Click **Check Provider** — green status means connected
+
+![AI Settings Tab — Provider Config](screenshots/ai_02_settings_provider.png)
+
+### Step 3: Build Vector Database (Recommended)
+
+In the same **Settings** tab:
+1. Click **Build Vector DB**
+2. Wait 5-10 minutes — shows live progress per textbook
+3. Green "READY" when complete
+
+![AI Settings Tab — Vector DB Build](screenshots/ai_03_vdb_build.png)
+
+### Step 4: Generate a Reading
+
+Open **AI and Learn → AI Chat** tab:
+1. Select a topic (general, career, relationship, health, etc.)
+2. Choose style (concise, detailed, professional)
+3. Click **Interpret Chart**
+4. The reading streams live with bold formatting
+
+![AI Chat Tab — Chart Interpretation](screenshots/ai_04_chat_interpret.png)
+
+### Step 5: Ask Specific Questions
+
+In the same **AI Chat** tab:
+1. Type a question in the input box
+2. Click **Ask**
+3. The AI answers with references to your chart data
+
+![AI Chat Tab — Q&A](screenshots/ai_05_chat_ask.png)
+
+### Step 6: Get Remedial Suggestions
+
+Click **Suggest Remedies** for gemstone, mantra, and ritual recommendations
+based on your chart's weakest areas.
+
+![AI Chat Tab — Remedies](screenshots/ai_06_chat_remedies.png)
+
+### Step 7: Learn with the AI Teacher
+
+Open **AI and Learn → AI Teacher** tab:
+1. Type any astrology question
+2. Click **Ask Guru**
+3. The Teacher searches 16 textbooks and explains step by step
+
+![AI Teacher Tab](screenshots/ai_07_teacher.png)
+
+---
+
+### Screenshot Guide
+
+Replace the placeholder images above with actual screenshots. Take screenshots of:
+1. **Birth data form** — after clicking Calculate, showing the chart
+2. **Settings → Provider** — showing green "ONLINE" status
+3. **Settings → VDB** — showing "Built: X chunks with embeddings — READY"
+4. **AI Chat → Interpret** — showing a streaming reading in progress
+5. **AI Chat → Ask** — showing a Q&A response
+6. **AI Chat → Remedies** — showing remedy suggestions
+7. **AI Teacher** — showing a teaching response
+
+Create a `screenshots/` folder in the wiki repo and upload PNG files with
+the filenames shown above. The images will appear automatically.
