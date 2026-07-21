@@ -264,17 +264,3 @@ Open **AI and Learn → AI Teacher** tab:
 ![AI Teacher Tab](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_07_teacher.png)
 
 ---
-
-### Screenshot Guide
-
-Replace the placeholder images above with actual screenshots. Take screenshots of:
-1. **Birth data form** — after clicking Calculate, showing the chart
-2. **Settings → Provider** — showing green "ONLINE" status
-3. **Settings → VDB** — showing "Built: X chunks with embeddings — READY"
-4. **AI Chat → Interpret** — showing a streaming reading in progress
-5. **AI Chat → Ask** — showing a Q&A response
-6. **AI Chat → Remedies** — showing remedy suggestions
-7. **AI Teacher** — showing a teaching response
-
-Create a `screenshots/` folder in the wiki repo and upload PNG files with
-the filenames shown above. The images will appear automatically.
