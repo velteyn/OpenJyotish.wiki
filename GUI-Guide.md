@@ -2,21 +2,10 @@
 
 Launch: `jhora gui` or `./run.sh`.
 
-## Layout
+The interface is a modern dark theme with a **left sidebar navigation rail**
+and a birth-data panel. The sidebar drives eight pages in a stacked layout.
 
-```
-┌─ Input Form ──────────────────────────────────────────┐
-│ Date: [____]  Time: [____]                            │
-│ City: [____________][Find]                            │
-│ TZ:   [____][🕐 Now]  Lat: [____] Lon: [____][Locate] │
-│ [Style▼][Ayanamsa▼][Navamsa]         [Calculate]      │
-└───────────────────────────────────────────────────────┘
-
-┌─ 8 Main Tabs ─────────────────────────────────────┐
-│ Dashboard │ Chart & Varga │ Strengths │ Dasas     │
-│ Transits & Tajaka │ Special │ AI & Learn │ Tools  │
-└───────────────────────────────────────────────────┘
-```
+![Dashboard](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_dashboard.png)
 
 ## Getting Started
 
@@ -25,7 +14,7 @@ Launch: `jhora gui` or `./run.sh`.
 3. Click **Now** for current date/time
 4. Click **Calculate** or press Enter
 
-## Tab Categories
+## Pages
 
 ### Dashboard
 Single-page overview: current dasa, transits, strengths, upcoming events.
@@ -35,17 +24,25 @@ Your daily starting point.
 Sub-tabs: Chart View, Planets, Houses & Chalit, Varga Charts, Yogas.
 Full chart analysis with South/North/East Indian styles.
 
+![Chart & Varga](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_chart_varga.png)
+
 ### Strengths
 Sub-tabs: Shadbala (all 6 components), Arudha & Karaka, Ashtakavarga.
 Three stacked tables showing planetary and house strengths.
+
+![Strengths](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_strengths.png)
 
 ### Dasas
 Vimsottari dasa with interactive bar chart. Click bars to expand antardasas.
 White vertical line marks "NOW". Colored by planet.
 
+![Dasas](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_dasas.png)
+
 ### Transits & Tajaka
 Sub-tabs: Transits, Tajaka & TP, Mundane.
 Current transits with SAV scores, solar return charts, world events.
+
+![Transits](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_transits.png)
 
 ### Special
 Sub-tabs: Matchmaking, Prasna, Muhurta.
@@ -54,6 +51,7 @@ Two-chart compatibility, horary by number, electional timing.
 ### AI & Learn
 Sub-tabs: AI Chat, AI Teacher, Knowledge, Reading.
 LLM interpretation, interactive teaching, textbook search, rule-based reading.
+See the [AI Complete Guide](AI-Complete-Guide) for AI screenshots.
 
 ### Tools
 Ephemeris: daily planet table for any date range.
