@@ -41,6 +41,22 @@ jhora dasa "1973-03-13 13:55 +0100" --start lagna --sesham full --year-def tithi
 
 See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for the full explanation.
 
+`lagnas` optionally includes a **User's Special Lagna (USL)** — a configurable point
+that starts at the chosen planet's rising longitude and advances at `n × 15°/hr`:
+
+```bash
+jhora lagnas "1970-04-04 17:48:20 +0530 13.08 80.27" --planet ju --factor 9
+```
+
+| Flag | Choices | Default |
+|------|---------|---------|
+| `--planet` / `-p` | `su`, `mo`, `ma`, `me`, `ju`, `ve`, `sa`, `ra`, `ke` | (none — USL off) |
+| `--factor` / `-f` | any float (speed multiplier) | `1.0` |
+| `--reverse` / `-r` | flag — reverse direction (for Rahu/Ketu) | off |
+
+The USL is shown as the planet abbreviation + factor (+ `R` if reversed), e.g. `Ju9` or
+`Ra3R`. Omitting `--planet` shows only the standard special lagnas.
+
 ## Special Topics
 
 | Command | Description |
@@ -68,7 +84,7 @@ See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for the full explanation.
 | `analyze` | AI-friendly JSON — all 16 data sections |
 | `export` | HTML report (printable to PDF) |
 | `ephemeris` | Daily planet table for any date range |
-| `lagnas` | All special lagnas with meanings |
+| `lagnas` | All special lagnas with meanings (optional User's Special Lagna) |
 | `learning` | Marana karaka, KP sub-lords, vaiseshikamsas |
 | `chakras` | Sarvatobhadra + Kota chakras |
 | `tui` | Launch interactive terminal UI |

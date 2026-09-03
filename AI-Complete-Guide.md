@@ -54,7 +54,7 @@ Generates a full Vedic reading of your chart. The AI receives:
 - Current dasa periods with upcoming transitions
 - Current transits with SAV scores
 - Ashtakavarga bindus per sign
-- Upagrahas, special lagnas, chara karakas
+- Upagrahas, special lagnas (incl. optional User's Special Lagna), chara karakas
 - KP sub-lords, marana karaka, vaiseshikamsas
 - Textbook citations via FTS5 or vector search
 
@@ -166,6 +166,8 @@ data = json.loads(subprocess.run(
 # Access specific data
 current_md = next(md for md in data["dasa"]["mahadashas"] if md["current"])
 strongest_planet = max(data["shadbala"].items(), key=lambda x: x[1]["total_virupas"])
+# User's Special Lagna appears in data["special_lagnas"] under its display name
+# (e.g. "Ju9") when a USL config is provided to the pipeline.
 ```
 
 See [CLI Reference](CLI-Reference) for all 27 commands.

@@ -34,6 +34,7 @@ Each main menu item opens a sub-menu:
 - Yogas detection
 - Varga charts (8 levels)
 - Ashtakavarga SAV
+- User's Special Lagna (planet/factor/reverse) — use menu item `6`
 
 **Strengths** (press `s`)
 - Shadbala (planetary)

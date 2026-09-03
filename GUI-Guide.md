@@ -26,6 +26,19 @@ Full chart analysis with South/North/East Indian styles.
 
 ![Chart & Varga](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_chart_varga.png)
 
+#### User's Special Lagna (USL)
+Below the consolidated planet table on the chart page is a **User's Special Lagna**
+group box. It lets you define a custom lagna from any planet:
+
+- **Planet** combo — Su/Mo/Ma/Me/Ju/Ve/Sa/Ra/Ke
+- **Factor** spin box — speed multiplier `n` (the USL advances at `n × 15°/hr`)
+- **Reverse** checkbox — reverse direction (typically for Rahu/Ketu)
+
+Click **Apply** to recompute. The USL row appears in the planet table with its display
+name (e.g. `Ju9` for Jupiter × 9, or `Ra3R` for Rahu × 3 reversed).
+
+![Chart & Varga](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_chart_varga.png)
+
 ### Strengths
 Sub-tabs: Shadbala (all 6 components), Arudha & Karaka, Ashtakavarga.
 Three stacked tables showing planetary and house strengths.
