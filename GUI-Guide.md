@@ -36,6 +36,15 @@ Three stacked tables showing planetary and house strengths.
 Vimsottari dasa with interactive bar chart. Click bars to expand antardasas.
 White vertical line marks "NOW". Colored by planet.
 
+Three dropdowns above the chart configure the dasa — **Seed**, **Sesham**, and **Year**:
+- Seed: `Moon`, `Lagna`, `Sun`, `Kshema Tara`, `Utpanna Tara`, `Adhana Tara`
+- Sesham: `Moon (reduce first MD)`, `Full (120yr cycle)`
+- Year: `Solar`, `Savana`, `Tithi`
+
+Changing any dropdown re-renders the periods instantly. These apply to nakshatra
+dasas (Vimsottari, Ashtottari, Yogini) and are ignored for rasi dasas.
+See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for details.
+
 ![Dasas](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_dasas.png)
 
 ### Transits & Tajaka

@@ -19,13 +19,27 @@ All 27 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
 
 | Command | Description |
 |---------|-------------|
-| `dasa` | Vimsottari dasa periods |
+| `dasa` | Vimsottari dasa periods (seed/sesham/year options, see below) |
 | `dasa-timeline` | Text bar chart with now-marker |
 | `transit` | Current transits with SAV scores |
 | `tajaka` | Solar return chart |
 | `tithi-pravesha` | Annual solar-tithi ingress |
 | `progression` | Secondary progressions (1 day = 1 year) |
 | `conditional-dasas` | List which additional dasas apply |
+
+`dasa` accepts three options controlling seed, sesham, and year definition:
+
+```bash
+jhora dasa "1973-03-13 13:55 +0100" --start lagna --sesham full --year-def tithi
+```
+
+| Flag | Choices | Default |
+|------|---------|---------|
+| `--start` | `moon`, `lagna`, `sun`, `kshema`, `utpanna`, `adhana` | `moon` |
+| `--sesham` | `moon`, `full` | `moon` |
+| `--year-def` | `solar`, `savana`, `tithi` | `solar` |
+
+See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for the full explanation.
 
 ## Special Topics
 
