@@ -26,7 +26,15 @@ Full chart analysis with South/North/East Indian styles.
 
 ![Chart & Varga](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_chart_varga.png)
 
+#### Special Lagnas
+
+The consolidated planet table on the chart page includes the **special lagnas**:
+the built-in sunrise-based ones (Bhava, Hora, Ghati), Sree Lagna, plus the classic
+set — **Bhrigu Bindu, Indu Lagna, Varnada Lagna, Pranapada Lagna, Vighati Lagna,
+Upapada Lagna** — each in longitude with nakshatra/pada/rasi.
+
 #### User's Special Lagna (USL)
+
 Below the consolidated planet table on the chart page is a **User's Special Lagna**
 group box. It lets you define a custom lagna from any planet:
 
@@ -37,7 +45,8 @@ group box. It lets you define a custom lagna from any planet:
 Click **Apply** to recompute. The USL row appears in the planet table with its display
 name (e.g. `Ju9` for Jupiter × 9, or `Ra3R` for Rahu × 3 reversed).
 
-![Chart & Varga](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_chart_varga.png)
+> Screenshot placeholder: upload `screenshots/gui_chart_varga.png` (shows the
+> consolidated planet table with the classic + User's special lagnas) when available.
 
 ### Strengths
 Sub-tabs: Shadbala (all 6 components), Arudha & Karaka, Ashtakavarga.
