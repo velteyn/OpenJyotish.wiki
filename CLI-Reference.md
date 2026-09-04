@@ -19,7 +19,7 @@ All 27 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
 
 | Command | Description |
 |---------|-------------|
-| `dasa` | Vimsottari dasa periods (seed/sesham/year options, see below) |
+| `dasa` | Dasas periods for any system (seed/sesham/year options for nakshatra dasas) |
 | `dasa-timeline` | Text bar chart with now-marker |
 | `transit` | Current transits with SAV scores |
 | `tajaka` | Solar return chart |
@@ -27,17 +27,27 @@ All 27 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
 | `progression` | Secondary progressions (1 day = 1 year) |
 | `conditional-dasas` | List which additional dasas apply |
 
-`dasa` accepts three options controlling seed, sesham, and year definition:
+`dasa` takes the birth data, a dasa `system`, and options controlling seed,
+sesham, and year definition (the last three apply to the nakshatra dasas):
 
 ```bash
-jhora dasa "1973-03-13 13:55 +0100" --start lagna --sesham full --year-def tithi
+jhora dasa "1973-03-13 13:55 +0100" vimsottari --start lagna --sesham full --year-def tithi
+jhora dasa "1973-03-13 13:55 +0100" chara
+jhora dasa "1973-03-13 13:55 +0100" kalachakra
 ```
+
+| Argument | Choices | Default |
+|----------|---------|---------|
+| `system` | `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra` | `vimsottari` |
 
 | Flag | Choices | Default |
 |------|---------|---------|
 | `--start` | `moon`, `lagna`, `sun`, `kshema`, `utpanna`, `adhana` | `moon` |
 | `--sesham` | `moon`, `full` | `moon` |
 | `--year-def` | `solar`, `savana`, `tithi` | `solar` |
+
+Seed/sesham/year only affect the nakshatra dasas (`vimsottari`, `ashtottari`,
+`yogini`).
 
 See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for the full explanation.
 

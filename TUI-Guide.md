@@ -43,12 +43,13 @@ Each main menu item opens a sub-menu:
 - Learning Aids (KP, Marana Karaka)
 
 **Dasas & Timing** (press `a`)
-- Dasa periods
+- Dasa periods — prompts for a **system** (`vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`), then shows that system's periods
 - Dasa timeline (bar chart)
-- Dasa Settings (seed/sesham/year) — prompts for each value, echoes the selection
+- Dasa Settings (system/seed/sesham/year) — prompts for each value, echoes the selection
 - Chakras
 
-The dasa table header shows the active seed/sesham (e.g. `seed=lagna sesham=full`).
+The dasa table header shows the active system, and for the nakshatra dasas the
+seed/sesham/year (e.g. `Yogini Dasa (seed=lagna, sesham=full, year=solar)`).
 See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for details.
 
 **Transits & Tajaka** (press `t`)

@@ -51,7 +51,11 @@ Generates a full Vedic reading of your chart. The AI receives:
 - All 9 planets with signs, houses, nakshatras, dignities
 - Shadbala, Bhava Bala, Vimsopaka Bala strengths
 - All detected yogas with planet lists
-- Current dasa periods with upcoming transitions
+- Current dasa periods with upcoming transitions. The detailed snapshot is the
+  Vimsottari Mahadasha/Antardasha (Moon seed, Moon sesham, solar year); the
+  context also reports the **current Mahadasha ruler in every other system**
+  (Ashtottari, Yogini, Sudasa, Chara, Narayana, Kalachakra) so the model knows
+  which is active in each.
 - Current transits with SAV scores
 - Ashtakavarga bindus per sign
 - Upagrahas, special lagnas (incl. optional User's Special Lagna), chara karakas
