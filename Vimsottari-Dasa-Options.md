@@ -45,8 +45,12 @@ Determines how dasa periods are measured.
 ### CLI
 
 ```bash
-jhora dasa "1973-03-13 13:55 +0100" --start lagna --sesham full --year-def tithi
+jhora dasa "1973-03-13 13:55 +0100" vimsottari --start lagna --sesham full --year-def tithi
 ```
+
+The `system` positional (`vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`,
+`narayana`, `kalachakra`) selects the dasa; the seed/sesham/year flags below apply
+to the nakshatra dasas (Vimsottari, Ashtottari, Yogini).
 
 Flags:
 
