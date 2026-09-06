@@ -87,6 +87,11 @@ The USL is shown as the planet abbreviation + factor (+ `R` if reversed), e.g. `
 | `knowledge` | Search 16 Vedic textbooks (FTS5) |
 | `interpret` | Rule-based chart reading |
 
+`ai` and `teach` auto-select a usable chat model when `--model` is omitted (or
+left at its default): they reuse whatever chat model the server has loaded, load
+the best small one automatically if possible, and otherwise print a download
+suggestion (models ≤9GB) and exit.
+
 ## Export & Utilities
 
 | Command | Description |

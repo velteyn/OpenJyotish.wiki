@@ -64,6 +64,8 @@ See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for details.
 
 **AI & Knowledge** (press `i`)
 - Chart reading (rule-based)
+- AI LLM reading (auto-selects the server's chat model; use the CLI `ai`
+  command's `--provider`/`--model` options to control which server is used)
 - Knowledge search (FTS5)
 
 **Tools & Export** (press `u`)

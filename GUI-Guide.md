@@ -87,6 +87,11 @@ Sub-tabs: AI Chat, AI Teacher, Knowledge, Reading.
 LLM interpretation, interactive teaching, textbook search, rule-based reading.
 See the [AI Complete Guide](AI-Complete-Guide) for AI screenshots.
 
+The **Settings** tab's **Check Provider** button auto-picks a usable chat model
+for you (reusing the one already loaded, else loading a small model, else showing
+a ≤9GB download suggestion) and displays the resolved model name in the status
+line — no manual model selection required.
+
 ### Tools
 Ephemeris: daily planet table for any date range.
 

@@ -21,13 +21,28 @@ ollama pull llama3.2    # or mistral, qwen2.5:14b, gemma3:12b
 
 OpenJyotish auto-detects both. No config needed.
 
+**Model auto-selection (no manual picking needed):** OpenJyotish enumerates the
+models available on your server and automatically uses a usable *chat* model —
+even if you left the model field on its default (`loaded`). It:
+
+1. Skips embedding/vision-only models (they have no chat endpoint),
+2. Uses the chat model that is already loaded, if any,
+3. If none is loaded, tries to load the best small chat model automatically
+   (LM Studio), and
+4. If no chat model exists at all, tells you exactly which one to download
+   (always ≤9GB, e.g. `Qwen 3 8B` ~4.9GB or `Llama 3.2 3B` ~2GB).
+
+Reasoning models (Qwen3, DeepSeek) are supported: their "thinking" is streamed
+live while they reason, and the final answer is shown when it arrives.
+
 ### 2. Test Connection
 
 In the GUI: **AI and Learn → Settings** tab:
 1. Select provider (LM Studio / Ollama)
-2. Enter model name (auto-detected on first check)
+2. Enter model name (auto-detected on first check — or leave the default)
 3. Click **Check Provider**
-4. Green = connected. All AI features unlock.
+4. Green = connected. All AI features unlock. "Check Provider" also reports
+   which chat model was resolved and, if none is usable, what to download.
 
 ### 3. Build Vector Database (Recommended)
 
@@ -197,7 +212,8 @@ See [CLI Reference](CLI-Reference) for all 27 commands.
 | Problem | Solution |
 |---------|----------|
 | "AI not connected" | Check server is running. Settings → Check Provider |
-| Empty reading | Model may be too small. Try 7B+ model. |
+| "No usable chat model" | Load the suggested model (≤9GB) and retry. Check Provider shows download instructions |
+| Empty reading | Model may be too small. Try 7B+ model, or a reasoning model (Qwen3) |
 | Garbled text | Clear `__pycache__` directories and restart |
 | "Embedding failed" | Load nomic-embed-text model in your AI server |
 | Build hangs | Use batch_size=5, throttle=1s. Check LM Studio logs |
