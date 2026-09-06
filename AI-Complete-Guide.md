@@ -290,3 +290,15 @@ Open **AI and Learn → AI Teacher** tab:
 ![AI Teacher Tab](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_07_teacher.png)
 
 ---
+
+## Live Updates During Generation
+
+Reasoning models (Qwen3, DeepSeek) spend time deliberating before answering.
+While they think the window shows a live **⏳ Thinking…** indicator, so the app
+never looks frozen; it is replaced the moment the answer starts streaming.
+The chain-of-thought itself is never shown.
+
+LM Studio generation caps the reasoning phase at 1024 thinking tokens so a
+complete answer always fits in the output budget (Ollama/unsloth keep their own
+behavior). With this, long questions return a full reading instead of
+"no visible answer".
