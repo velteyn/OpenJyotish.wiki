@@ -217,6 +217,7 @@ See [CLI Reference](CLI-Reference) for all 27 commands.
 | "AI not connected" | Check server is running. Settings → Check Provider |
 | "No usable chat model" | Load the suggested model (≤9GB) and retry. Check Provider shows download instructions |
 | Empty reading | Model may be too small. Try 7B+ model, or a reasoning model (Qwen3) |
+| Ask returns a "planning" essay instead of a reading | Reasonable model over-deliberated. The app now instructs reasoning models to answer directly and increases the token budget, so a fresh attempt returns the answer. Regenerate if you hit an outdated cached prompt |
 | Garbled text | Clear `__pycache__` directories and restart |
 | "Embedding failed" | Load nomic-embed-text model in your AI server |
 | Build hangs | Use batch_size=5, throttle=1s. Check LM Studio logs |
