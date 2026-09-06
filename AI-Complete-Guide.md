@@ -54,7 +54,7 @@ Generates a full Vedic reading of your chart. The AI receives:
 - Current dasa periods with upcoming transitions. The detailed snapshot is the
   Vimsottari Mahadasha/Antardasha (Moon seed, Moon sesham, solar year); the
   context also reports the **current Mahadasha ruler in every other system**
-  (Ashtottari, Yogini, Sudasa, Chara, Narayana, Kalachakra) so the model knows
+  (Ashtottari, Yogini, Sudasa, Chara, Narayana, Kalachakra, Brahma) so the model knows
   which is active in each.
 - Current transits with SAV scores
 - Ashtakavarga bindus per sign

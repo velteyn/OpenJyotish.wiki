@@ -38,7 +38,7 @@ jhora dasa "1973-03-13 13:55 +0100" kalachakra
 
 | Argument | Choices | Default |
 |----------|---------|---------|
-| `system` | `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra` | `vimsottari` |
+| `system` | `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`, `brahma` | `vimsottari` |
 
 | Flag | Choices | Default |
 |------|---------|---------|

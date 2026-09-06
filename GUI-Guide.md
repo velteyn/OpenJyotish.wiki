@@ -55,8 +55,11 @@ Three stacked tables showing planetary and house strengths.
 ![Strengths](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/gui_strengths.png)
 
 ### Dasas
-Vimsottari dasa with interactive bar chart. Click bars to expand antardasas.
+Interactive dasa chart with a system selector. Click bars to expand antardasas.
 White vertical line marks "NOW". Colored by planet.
+
+A **Dasa System** dropdown (**Vimsottari**, Ashtottari, Yogini, Sudasa, Chara,
+Narayana, Kalachakra, **Brahma**) selects the system; Vimsottari is the default.
 
 Three dropdowns above the chart configure the dasa — **Seed**, **Sesham**, and **Year**:
 - Seed: `Moon`, `Lagna`, `Sun`, `Kshema Tara`, `Utpanna Tara`, `Adhana Tara`
