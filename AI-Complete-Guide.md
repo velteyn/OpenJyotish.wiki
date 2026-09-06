@@ -32,8 +32,11 @@ even if you left the model field on its default (`loaded`). It:
 4. If no chat model exists at all, tells you exactly which one to download
    (always ≤9GB, e.g. `Qwen 3 8B` ~4.9GB or `Llama 3.2 3B` ~2GB).
 
-Reasoning models (Qwen3, DeepSeek) are supported: their "thinking" is streamed
-live while they reason, and the final answer is shown when it arrives.
+Reasoning models (Qwen3, DeepSeek) are supported: their internal "thinking" is
+never shown — only the final answer is streamed into the output windows. Answers
+are rendered from Markdown (headings, bold, lists, tables, code) and shown at a
+larger font on all output panels. If a model spends its budget thinking and
+produces no answer, a short notice is shown instead of raw chain-of-thought.
 
 ### 2. Test Connection
 

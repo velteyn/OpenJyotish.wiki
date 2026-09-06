@@ -88,9 +88,15 @@ LLM interpretation, interactive teaching, textbook search, rule-based reading.
 See the [AI Complete Guide](AI-Complete-Guide) for AI screenshots.
 
 The **Settings** tab's **Check Provider** button auto-picks a usable chat model
-for you (reusing the one already loaded, else loading a small model, else showing
-a ≤9GB download suggestion) and displays the resolved model name in the status
-line — no manual model selection required.
+ for you (reusing the one already loaded, else loading a small model, else showing
+ a ≤9GB download suggestion) and displays the resolved model name in the status
+ line — no manual model selection required.
+
+ AI Chat and AI Teacher answers are rendered from Markdown (headings, bold, lists,
+ tables, code) at a larger font. Reasoning-model "thinking" is never shown — only
+ the final answer appears; if a model returns thinking only, a short notice is
+ displayed instead of raw chain-of-thought. The Dasa, Kuta, Prasna, Muhurta,
+ Knowledge Base, and Reading output panels also use the larger output font.
 
 ### Tools
 Ephemeris: daily planet table for any date range.
