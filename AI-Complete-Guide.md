@@ -100,7 +100,7 @@ jhora ai --context 2048 "birthdata"
 
 **Topics**: general, relationship, career, health, spirituality, children, finance, mundane
 
-**GUI**: **AI and Learn → AI Chat** tab. Select topic, click "Interpret Chart".
+**GUI**: **AI and Learn → AI Chat** tab. Select topic, click **Interpret**.
 
 **Example output:**
 ```
@@ -228,6 +228,10 @@ See [CLI Reference](CLI-Reference) for all 27 commands.
 The GUI provides the same AI features with a visual interface. All computation
 happens locally — your chart data never leaves your machine.
 
+> Screenshots below reflect the current v1.5.0 UI (Ollama provider, rendered
+> Markdown output, larger output fonts). The live **⏳ Thinking…** indicator is
+> shown while reasoning models prepare their answer.
+
 ### Step 1: Enter Birth Data
 
 Fill the form with date, time, latitude, longitude, timezone.
@@ -259,7 +263,7 @@ In the same **Settings** tab:
 Open **AI and Learn → AI Chat** tab:
 1. Select a topic (general, career, relationship, health, etc.)
 2. Choose style (concise, detailed, professional)
-3. Click **Interpret Chart**
+3. Click **Interpret**
 4. The reading streams live with bold formatting
 
 ![AI Chat Tab — Chart Interpretation](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_04_chat_interpret.png)
@@ -275,7 +279,7 @@ In the same **AI Chat** tab:
 
 ### Step 6: Get Remedial Suggestions
 
-Click **Suggest Remedies** for gemstone, mantra, and ritual recommendations
+Click **Remedies** for gemstone, mantra, and ritual recommendations
 based on your chart's weakest areas.
 
 ![AI Chat Tab — Remedies](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_06_chat_remedies.png)
