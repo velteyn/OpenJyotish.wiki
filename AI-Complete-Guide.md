@@ -299,6 +299,12 @@ never looks frozen; it is replaced the moment the answer starts streaming.
 The chain-of-thought itself is never shown.
 
 LM Studio generation caps the reasoning phase at 1024 thinking tokens so a
-complete answer always fits in the output budget (Ollama/unsloth keep their own
-behavior). With this, long questions return a full reading instead of
-"no visible answer".
+complete answer always fits in the output budget. **Ollama** controls thinking
+differently: with a thinking model (Qwen3-class etc.) OpenJyotish sends
+`reasoning_effort="low"`, which bounds hidden deliberation so the answer still has
+output budget; plain chat models (e.g. `gemma3`) are left untouched. This is the
+difference between "a full reading" and "no visible answer" on long questions.
+
+> Note: on current Ollama builds the OpenAI-compatible `/v1` endpoint only streams
+> the answer (`content`), never `reasoning_content`, so there is nothing to hide —
+> the chain-of-thought is never shown in any provider.
