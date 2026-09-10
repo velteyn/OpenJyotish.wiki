@@ -74,9 +74,17 @@ The USL is shown as the planet abbreviation + factor (+ `R` if reversed), e.g. `
 | `kuta` | Marriage compatibility (Porutham + Ashta Koota) |
 | `prasna` | Horary (108/249/Nadi modes) |
 | `muhurta` | Electional — 11 task types |
+| `choghadiya` | Day/Night Choghadiya slots (8+8) → `jhora choghadiya [date] --lat --lon --tz [--now]` |
 | `mundane` | World events, eclipses, ingresses |
 | `compare` | Natal vs transit or two-chart comparison |
 | `panchanga` | Monthly calendar (tithi/nakshatra/rahu kalam) |
+
+`choghadiya` accepts a date like `2026-09-03` (default: today) with `--lat`, `--lon` and
+`--tz` (hours east of UTC). It prints 8 day slots (sunrise→sunset) and 8 night slots
+(sunset→next sunrise) with rating (Good/Neutral/Bad) and ruling graha. Add `--now` to
+highlight the currently-active slot and show minutes remaining. Ratings follow the
+planetary-hour convention: **Good** = Amrit/Shubh/Labh, **Neutral** = Char,
+**Bad** = Rog/Kaal/Udveg.
 
 ## AI & Knowledge
 

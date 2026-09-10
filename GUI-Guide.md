@@ -82,6 +82,11 @@ Current transits with SAV scores, solar return charts, world events.
 Sub-tabs: Matchmaking, Prasna, Muhurta.
 Two-chart compatibility, horary by number, electional timing.
 
+The **Muhurta** sub-tab's **Choghadiya** button populates the results table with all 16
+day/night slots for the selected date and location, colored by rating (Good=green,
+Neutral=yellow, Bad=red). When the selected date is today, the currently-active slot is
+highlighted and the detail pane shows remaining minutes.
+
 ### AI & Learn
 Sub-tabs: AI Chat, AI Teacher, Knowledge, Reading.
 LLM interpretation, interactive teaching, textbook search, rule-based reading.

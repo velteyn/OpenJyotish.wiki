@@ -61,6 +61,8 @@ See [Vimsottari Dasa Options](Vimsottari-Dasa-Options) for details.
 - Matchmaking (enter partner chart)
 - Prasna (horary by number)
 - Muhurta (electional scores)
+- Choghadiya (day/night slots — full 16-slot table for the chart date/location, current
+  slot highlighted with minutes remaining)
 
 **AI & Knowledge** (press `i`)
 - Chart reading (rule-based)

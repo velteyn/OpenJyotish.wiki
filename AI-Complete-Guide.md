@@ -77,6 +77,9 @@ Generates a full Vedic reading of your chart. The AI receives:
 - Current transits with SAV scores
 - Ashtakavarga bindus per sign
 - Upagrahas, special lagnas (incl. optional User's Special Lagna), chara karakas
+- Choghadiya — the 8 day + 8 night slots for the chart date/location and, at runtime, the
+  currently-active slot (with minutes remaining) and the next Good slot; the AI answers
+  "is this a good time?" questions from this context, consistent with the CLI/TUI/GUI tables
 - KP sub-lords, marana karaka, vaiseshikamsas
 - Textbook citations via FTS5 or vector search
 
