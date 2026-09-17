@@ -58,7 +58,7 @@ jhora teach "How do I predict career?" --chart "birthdata"
 
 ```bash
 jhora analyze "birthdata"
-# → 10KB JSON, 16 sections, pipe to AI agents
+# → 21-section JSON, pipe to AI agents
 ```
 
 ```python
@@ -70,14 +70,22 @@ data = json.loads(subprocess.run(
 
 ## Vector Database
 
-16 textbooks (1.96M chars) are chunked and stored in SQLite.
+The bundled library (14 books: our 10-chapter Primer + 4 public-domain
+classics) plus your own imports are chunked and stored in SQLite.
 FTS5 keyword search works immediately. Vector/semantic search
 requires Ollama or LM Studio with an embedding model.
 
 ```bash
-# Build vector DB (one time)
-python3 -c "from jhora.ai.embeddings import EmbeddingStore; EmbeddingStore().build()"
+# Import your own textbooks (repeat per file)
+jhora knowledge-import mybook.txt
+
+# Search the library
+jhora knowledge "dasa effects"
 ```
+
+Build the vector DB from the GUI (AI and Learn → Settings → **Build
+Vector DB**). See [Knowledge Base](Knowledge-Base) for the bundled list,
+personal library, and troubleshooting.
 
 ## Context Budgeting
 

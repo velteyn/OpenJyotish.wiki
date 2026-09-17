@@ -5,14 +5,14 @@ src/jhora/
 ├── types/          Enums: Graha, Rasi, Nakshatra, Varga, Bhava, Dasa
 ├── ephemeris/      Swiss Ephemeris wrapper (18 API functions)
 ├── charts/         ChartBuilder → ChartData (frozen, immutable)
-├── calc/           18 modules: strengths, yogas, dasas, transits...
-├── dasas/          12 dasa systems
+├── calc/           30 modules: strengths, yogas, dasas, transits...
+├── dasas/          18 dasa systems
 ├── ai/             AI engine, RAG, JSON export, embeddings, teacher
 ├── interpreter/    Chart reading, knowledge base
 ├── export/         HTML report generator
 ├── io/             Atlas (SQLite/FTS5), JHD parser
 ├── core/           Unified database (get_db singleton)
-├── cli/            Typer CLI (27 commands)
+├── cli/            Typer CLI (37 commands)
 ├── tui/            prompt_toolkit menu system
 └── ui/             PyQt6 GUI (8-category tabs, chart widget, dasa timeline)
 ```
@@ -51,9 +51,9 @@ Birth Data → ChartBuilder → ChartData (frozen)
 
 ## Database
 
-Single `data/jhora.db` (SQLite, ~6.5MB):
+Single `data/jhora.db` (SQLite):
 - `cities` — 34,006 cities with FTS5
-- `knowledge_texts` — 16 textbooks (1.96M chars) with FTS5
-- `textbook_chunks` — vector embeddings (optional)
+- `knowledge_texts` — bundled books + your imports, with FTS5 (shipped empty; loaded on first use)
+- `textbook_chunks` — vector embeddings (optional, built on demand)
 - `charts` + `chart_planets` — user-saved charts
 - `preferences` — key-value store

@@ -43,7 +43,7 @@ Each main menu item opens a sub-menu:
 - Learning Aids (KP, Marana Karaka)
 
 **Dasas & Timing** (press `a`)
-- Dasa periods — prompts for a **system** (`vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`, `brahma`), then shows that system's periods
+- Dasa periods — prompts for a **system** (18 systems: `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`, `brahma`, `karaka`, `moola`, `shoola`, `trikona`, `varnada`, `sthira`, `navamsa`, `yogardha`, `niryana-shoola`, `lagna-kendradi`), then shows that system's periods
 - Dasa timeline (bar chart)
 - Dasa Settings (system/seed/sesham/year) — prompts for each value, echoes the selection
 - Chakras

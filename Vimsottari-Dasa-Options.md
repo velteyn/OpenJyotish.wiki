@@ -49,7 +49,9 @@ jhora dasa "1973-03-13 13:55 +0100" vimsottari --start lagna --sesham full --yea
 ```
 
 The `system` positional (`vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`,
-`narayana`, `kalachakra`, `brahma`) selects the dasa; the seed/sesham/year flags below apply
+`narayana`, `kalachakra`, `brahma`, `karaka`, `moola`, `shoola`, `trikona`,
+`varnada`, `sthira`, `navamsa`, `yogardha`, `niryana-shoola`, `lagna-kendradi`)
+selects the dasa; the seed/sesham/year flags below apply
 to the nakshatra dasas (Vimsottari, Ashtottari, Yogini).
 
 Flags:

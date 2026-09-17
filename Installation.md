@@ -23,8 +23,8 @@ run.bat
 
 ## Release Zip (Windows — no Python)
 
-Download `openjyotish-v1.1.0-windows.zip` from [Releases](https://github.com/velteyn/OpenJyotish/releases).
-Extract, double-click `OpenJyotish.bat`. Everything included.
+Download the latest `openjyotish-v*-windows.zip` from [Releases](https://github.com/velteyn/OpenJyotish/releases).
+Extract, double-click `OpenJyotish.bat` (runs the first-time setup automatically). Everything included.
 
 ## Requirements
 
@@ -41,6 +41,6 @@ On Windows, download manually from https://www.astro.com/ftp/swisseph/ephe/.
 ## Verification
 
 ```bash
-jhora --help           # Should list 27 commands
+jhora --help           # Should list 37 commands
 jhora chart "1973-03-13 13:55 +0100 45.41 11.88"  # Should display a chart
 ```

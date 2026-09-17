@@ -6,6 +6,7 @@
 - [TUI Guide](TUI-Guide)
 - [GUI Guide](GUI-Guide)
 - [AI & Predictions](AI-and-Predictions)
+- [Knowledge Base](Knowledge-Base)
 - [Birth Data Format](Birth-Data-Format)
 - [Architecture](Architecture)
 - [AI Complete Guide](AI-Complete-Guide)

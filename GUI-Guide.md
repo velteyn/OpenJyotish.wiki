@@ -45,9 +45,6 @@ group box. It lets you define a custom lagna from any planet:
 Click **Apply** to recompute. The USL row appears in the planet table with its display
 name (e.g. `Ju9` for Jupiter × 9, or `Ra3R` for Rahu × 3 reversed).
 
-> Screenshot placeholder: upload `screenshots/gui_chart_varga.png` (shows the
-> consolidated planet table with the classic + User's special lagnas) when available.
-
 ### Strengths
 Sub-tabs: Shadbala (all 6 components), Arudha & Karaka, Ashtakavarga.
 Three stacked tables showing planetary and house strengths.
@@ -59,7 +56,9 @@ Interactive dasa chart with a system selector. Click bars to expand antardasas.
 White vertical line marks "NOW". Colored by planet.
 
 A **Dasa System** dropdown (**Vimsottari**, Ashtottari, Yogini, Sudasa, Chara,
-Narayana, Kalachakra, **Brahma**) selects the system; Vimsottari is the default.
+Narayana, Kalachakra, **Brahma**, Karaka, Moola, Shoola, Trikona, Varnada,
+Sthira, Navamsa, Yogardha, Niryana-Shoola, Lagna-Kendradi) selects the system;
+Vimsottari is the default. (Karaka adds a role choice; Shoola adds a seed-house row.)
 
 Three dropdowns above the chart configure the dasa — **Seed**, **Sesham**, and **Year**:
 - Seed: `Moon`, `Lagna`, `Sun`, `Kshema Tara`, `Utpanna Tara`, `Adhana Tara`
@@ -91,6 +90,9 @@ highlighted and the detail pane shows remaining minutes.
 Sub-tabs: AI Chat, AI Teacher, Knowledge, Reading.
 LLM interpretation, interactive teaching, textbook search, rule-based reading.
 See the [AI Complete Guide](AI-Complete-Guide) for AI screenshots.
+
+The **Knowledge** tab searches the textbook library and offers **Import
+books…** to add your own `.txt` textbooks. See [Knowledge Base](Knowledge-Base).
 
 The **Settings** tab's **Check Provider** button auto-picks a usable chat model
  for you (reusing the one already loaded, else loading a small model, else showing

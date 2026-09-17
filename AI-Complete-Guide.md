@@ -57,7 +57,10 @@ In **Settings** tab:
 2. Wait 5-10 minutes (shows live progress per textbook)
 3. Green "READY" message when complete
 
-This chunks 16 Vedic textbooks (1.96M chars) and indexes them for semantic search.
+This chunks the whole library — 14 bundled books (our 10-chapter Primer plus
+4 public-domain classics, ~3.2M chars) plus any books you imported — and
+indexes them for semantic search. See [Knowledge Base](Knowledge-Base) for
+the bundled list, personal imports, and troubleshooting.
 
 ## AI Features
 
@@ -170,7 +173,7 @@ jhora teach "How do I predict marriage timing?" --chart "birthdata"
 
 **GUI**: **AI and Learn → AI Teacher** tab. Type question, click "Ask Guru".
 
-The Teacher searches all 16 textbooks for relevant passages and explains
+The Teacher searches the whole library (bundled books + your imports) for relevant passages and explains
 concepts step by step with references.
 
 ## JSON API for AI Agents
@@ -179,7 +182,7 @@ For programmatic use, get all computed data as structured JSON:
 
 ```bash
 jhora analyze "birthdata"
-# → 10KB JSON, 16 sections, ready for AI tool-calling
+# → 21-section JSON, ready for AI tool-calling
 ```
 
 ```python
@@ -195,7 +198,7 @@ strongest_planet = max(data["shadbala"].items(), key=lambda x: x[1]["total_virup
 # (e.g. "Ju9") when a USL config is provided to the pipeline.
 ```
 
-See [CLI Reference](CLI-Reference) for all 27 commands.
+See [CLI Reference](CLI-Reference) for all 37 commands.
 
 ## Tips for Better Readings
 
@@ -223,6 +226,7 @@ See [CLI Reference](CLI-Reference) for all 27 commands.
 | Ask returns a "planning" essay instead of a reading | Reasonable model over-deliberated. The app now instructs reasoning models to answer directly and increases the token budget, so a fresh attempt returns the answer. Regenerate if you hit an outdated cached prompt |
 | Garbled text | Clear `__pycache__` directories and restart |
 | "Embedding failed" | Load nomic-embed-text model in your AI server |
+| Build finishes with 0 chunks (v1.6.1 and earlier) | Fixed on current main (PR #112). Workaround: open the Knowledge tab (or import any book) once first, then Build. See [Knowledge Base](Knowledge-Base) |
 | Build hangs | Use batch_size=5, throttle=1s. Check LM Studio logs |
 | PC freezes during build | The build runs in background. Wait for progress updates. |
 
@@ -259,6 +263,9 @@ In the same **Settings** tab:
 2. Wait 5-10 minutes — shows live progress per textbook
 3. Green "READY" when complete
 
+The build loads the 14 bundled books automatically on a fresh install.
+To add your own textbooks first, see [Knowledge Base](Knowledge-Base).
+
 ![AI Settings Tab — Vector DB Build](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_03_vdb_build.png)
 
 ### Step 4: Generate a Reading
@@ -292,7 +299,7 @@ based on your chart's weakest areas.
 Open **AI and Learn → AI Teacher** tab:
 1. Type any astrology question
 2. Click **Ask Guru**
-3. The Teacher searches 16 textbooks and explains step by step
+3. The Teacher searches the library and explains step by step
 
 ![AI Teacher Tab](https://raw.githubusercontent.com/wiki/velteyn/OpenJyotish/screenshots/ai_07_teacher.png)
 

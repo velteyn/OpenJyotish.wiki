@@ -52,6 +52,20 @@ D-3, D-7, D-9, etc.) weighted by varga importance. More comprehensive.
 Yes — download the Windows release zip from [Releases](https://github.com/velteyn/OpenJyotish/releases).
 Extract and double-click `OpenJyotish.bat`. No Python needed.
 
+## How do I add my own astrology books?
+
+Copy plain-text (`.txt`) books via the Knowledge tab → **Import books…**,
+or `jhora knowledge-import mybook.txt`. Then Build/Rebuild the Vector DB.
+Out of the box you already get our 10-chapter Primer plus four public-domain
+classics. See [Knowledge Base](Knowledge-Base).
+
+## Rebuild finishes with 0 chunks — where are the texts?
+
+On v1.6.1 and earlier the build only re-embeds books already in the database,
+and a fresh download ships that table empty. Fixed on current main (PR #112):
+the build now loads the bundled books automatically. On older builds,
+workaround: open the Knowledge tab (or import any book) once first, then Build.
+
 ## How do I contribute?
 
 See [CONTRIBUTING.md](https://github.com/velteyn/OpenJyotish/blob/main/CONTRIBUTING.md).

@@ -1,6 +1,6 @@
 # CLI Reference
 
-All 27 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
+All 37 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
 
 ## Chart & Analysis
 
@@ -8,7 +8,9 @@ All 27 CLI commands. Birth data format: `"YYYY-MM-DD HH:MM TZ LAT LON"`
 |---------|-------------|
 | `chart` | Rasi chart with planets, houses, upagrahas, outer planets |
 | `chart --chalit` | Show cusp-based (bhava) house positions |
+| `navamsa` | Navamsa (D-9) chart |
 | `yogas` | Detect 200+ planetary combinations |
+| `kuja-dosha` | Mars affliction (Mangal Dosha) analysis |
 | `shadbala` | Six-fold planetary strength |
 | `shadbala --bhava` | House strength (Bhava Bala) |
 | `shadbala --vimsopaka` | Varga-weighted strength |
@@ -38,7 +40,7 @@ jhora dasa "1973-03-13 13:55 +0100" kalachakra
 
 | Argument | Choices | Default |
 |----------|---------|---------|
-| `system` | `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`, `brahma` | `vimsottari` |
+| `system` | `vimsottari`, `ashtottari`, `yogini`, `sudasa`, `chara`, `narayana`, `kalachakra`, `brahma`, `karaka`, `moola`, `shoola`, `trikona`, `varnada`, `sthira`, `navamsa`, `yogardha`, `niryana-shoola`, `lagna-kendradi` | `vimsottari` |
 
 | Flag | Choices | Default |
 |------|---------|---------|
@@ -78,6 +80,7 @@ The USL is shown as the planet abbreviation + factor (+ `R` if reversed), e.g. `
 | `mundane` | World events, eclipses, ingresses |
 | `compare` | Natal vs transit or two-chart comparison |
 | `panchanga` | Monthly calendar (tithi/nakshatra/rahu kalam) |
+| `sphutas` | Prasna Marga auspicious-point longitudes |
 
 `choghadiya` accepts a date like `2026-09-03` (default: today) with `--lat`, `--lon` and
 `--tz` (hours east of UTC). It prints 8 day slots (sunrise→sunset) and 8 night slots
@@ -92,7 +95,8 @@ planetary-hour convention: **Good** = Amrit/Shubh/Labh, **Neutral** = Char,
 |---------|-------------|
 | `ai` | LLM chart reading (Ollama/LM Studio) |
 | `teach` | AI Teacher — learn Vedic astrology |
-| `knowledge` | Search 16 Vedic textbooks (FTS5) |
+| `knowledge` | Search the library: bundled books + your imports (FTS5) |
+| `knowledge-import` | Import your own textbook `.txt` files into the personal library |
 | `interpret` | Rule-based chart reading |
 
 `ai` and `teach` auto-select a usable chat model when `--model` is omitted (or
@@ -104,8 +108,10 @@ suggestion (models ≤9GB) and exit.
 
 | Command | Description |
 |---------|-------------|
-| `analyze` | AI-friendly JSON — all 16 data sections |
+| `analyze` | AI-friendly JSON — all 21 data sections |
 | `export` | HTML report (printable to PDF) |
+| `traditional-report` | Traditional one-page report (AstroSage-style) as PNG/JPG |
+| `download-ephe` | Download Swiss precision ephemeris files (one time) |
 | `ephemeris` | Daily planet table for any date range |
 | `lagnas` | All special lagnas with meanings (optional User's Special Lagna) |
 | `learning` | Marana karaka, KP sub-lords, vaiseshikamsas |
