@@ -61,6 +61,25 @@ jhora analyze "birthdata"
 # → 21-section JSON, pipe to AI agents
 ```
 
+## Third-party coding agents (Claude Code, opencode, …)
+
+You don't need the built-in AI. Export once, ask anywhere:
+
+```bash
+openjyotish analyze "1990-01-15 17:30 +0530 12.9716 77.5946" > chart.json
+```
+
+```bash
+opencode "Read chart.json. Using only its dates and positions, tell me
+about career in the next 6 months: current Mahadasha/Antardasha lords,
+their house lordships from lagna, Jupiter/Saturn transits, and one
+concrete caution. Quote engine dates verbatim, invent nothing."
+```
+
+Same prompt works in Claude Code (`claude "Read chart.json …"`) or any
+LLM chat with `chart.json` attached. The engine owns facts, the agent
+owns wording. See `docs/AI-AGENT-FORTUNE.md` for rules and examples.
+
 ```python
 import json, subprocess
 data = json.loads(subprocess.run(
